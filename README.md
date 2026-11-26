@@ -69,7 +69,7 @@ moodle-docker/
 ## 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/moodle-docker.git
+git clone https://github.com/Rud1u5/moodle-docker.git
 cd moodle-docker
 ```
 
