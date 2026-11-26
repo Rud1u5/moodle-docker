@@ -2,9 +2,24 @@
 
 Despliegue de **Moodle** (Learning Management System) con Docker Compose sobre macOS (Mac Pro 2019), como parte de la **Tarea 2.4** de la materia **DevOps / DevSecOps** del Instituto Tecnológico de Mérida.
 
+## Integrantes del equipo
+
+- Gabriel Ernesto Tamayo Herrera
+- Gaspar Gamboa Gorocica
+- Luis Fernando López Kú
+
+## Documento del reporte (Partes 1 y 2)
+
+Los pasos **1 y 2** de la actividad (datos de la Mac Pro 2019 y tutorial de Docker) están documentados en el PDF del equipo. El **paso 3** (despliegue de Moodle con Docker Compose, instalación y creación del Curso 1) se documenta en este repositorio.
+
+[![Portada del reporte](img/00-portada-reporte.png)](EXAMEN2.4_EnEQUIPO.pdf)
+
+📄 **[Abrir el PDF del reporte](EXAMEN2.4_EnEQUIPO.pdf)** — GitHub lo muestra con su visor de PDF.
 
 ## Contenido
 
+- [Integrantes del equipo](#integrantes-del-equipo)
+- [Documento del reporte (Partes 1 y 2)](#documento-del-reporte-partes-1-y-2)
 - [Requisitos](#requisitos)
 - [Estructura del repositorio](#estructura-del-repositorio)
 - [1. Clonar el repositorio](#1-clonar-el-repositorio)
@@ -44,7 +59,9 @@ moodle-docker/
 ├── docker-compose.yml
 ├── .env
 ├── README.md
+├── EXAMEN2.4_EnEQUIPO.pdf
 └── img/
+    ├── 00-portada-reporte.png
     ├── 01-mac-pro-2019-acerca-de.png
     ├── 02-docker-tutorial-getting-started.png
     ├── 03-dockerfile-vscode.png
